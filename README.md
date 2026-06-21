@@ -4,7 +4,7 @@
 >
 > 精選 2025–2026 **必讀 AI 論文**的**雙語**重點整理,涵蓋大語言模型、強化學習、智能體、視覺語言、具身智慧與機器人,附 Mermaid 知識圖譜與「轉職 Robotics Engineer 學習地圖」。
 
-![papers](https://img.shields.io/badge/papers-60%2B-blue) ![languages](https://img.shields.io/badge/languages-中文%20%2B%20English-green) ![domains](https://img.shields.io/badge/domains-8-orange) ![updated](https://img.shields.io/badge/updated-2026--06-lightgrey)
+![papers](https://img.shields.io/badge/papers-68-blue) ![languages](https://img.shields.io/badge/languages-中文%20%2B%20English-green) ![domains](https://img.shields.io/badge/domains-8-orange) ![updated](https://img.shields.io/badge/updated-2026--06-lightgrey)
 
 ---
 
@@ -20,7 +20,7 @@
 
 | | Count |
 |---|---|
-| 📚 必讀論文 Papers | **60+** (7 core domains + 7 robotics sub-fields) |
+| 📚 必讀論文 Papers | **68** (7 core domains + 7 robotics sub-fields) |
 | 🤖 Robotics sub-fields | VLA · Humanoid · Manipulation · Locomotion/Nav · World Models · Sim2Real · Dexterous/Tactile |
 | 🌐 Languages | 繁體中文 + English (every paper) |
 
@@ -30,7 +30,7 @@
 |------|------|
 | **[MAP.md](MAP.md)** | 🧭 Knowledge graph (Mermaid) + 8-field taxonomy |
 | **[papers/README.md](papers/README.md)** | 📚 Full paper index with arXiv links |
-| **[ROBOTICS_MAP.md](ROBOTICS_MAP.md)** | 🤖 Robotics-engineer learning path *(WIP)* |
+| **[ROBOTICS_MAP.md](ROBOTICS_MAP.md)** | 🤖 Robotics-engineer learning path — 4 stages, 24 papers |
 
 ## 📚 Domains / 領域
 
@@ -47,9 +47,9 @@
 
 ## 🚀 Roadmap
 
-- [x] 60+ bilingual paper summaries across 8 domains
-- [x] Mermaid knowledge map
-- [ ] Robotics learning path (`ROBOTICS_MAP.md`) — *in progress*
+- [x] 68 bilingual paper summaries across 8 domains
+- [x] Mermaid knowledge map ([MAP.md](MAP.md))
+- [x] Robotics learning path ([ROBOTICS_MAP.md](ROBOTICS_MAP.md)) — 4-stage roadmap, 24 papers
 - [ ] **Daily auto-update** via GitHub Actions (arXiv `cs.RO` + HuggingFace Daily Papers)
 - [ ] NotebookLM integration — turn each day's new papers into an audio overview
 
