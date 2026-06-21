@@ -1,0 +1,24 @@
+# 外部 clone 的第三方 GitHub 專案(原始碼不進版控,連結見 INDEX.md;需要時重新 clone)
+repos/
+
+# Playwright 抓取的中間產物(console log、snapshot、截圖)
+.playwright-mcp/
+
+# LinkedIn 文章全文(他人貼文,著作權/隱私;本地保留,不進 public repo)
+articles/
+
+# LinkedIn 原始抓取資料(含他人 feed 內容,有隱私考量;論文 metadata 仍保留)
+raw_data/posts-raw*.json
+
+# AI 內部開發筆記(含個人資訊與內部 roadmap,本地保留、不進 public repo)
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系統
+.DS_Store
+Thumbs.db
